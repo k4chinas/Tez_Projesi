@@ -1,0 +1,17 @@
+# STM32CubeIDE
+Debug/
+Release/
+.metadata/
+*.launch
+*.ioc.bak
+
+# Telemetri sunucusu
+node_modules/
+Telemetri_Sunucusu/data/
+.env
+
+# Python / MATLAB
+__pycache__/
+*.pyc
+*.asv
+*.autosave
